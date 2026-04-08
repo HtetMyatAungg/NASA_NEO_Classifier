@@ -22,7 +22,7 @@ Built as part of a structured ML fundamentals study path. The project covers the
 ## Features Used
 
 - `absolute_magnitude` — brightness of the asteroid (inverted scale)
-- `relative_velocity_kms` — speed relative to Earth in km/s
+- `relative_velocity_km_s` — speed relative to Earth in km/s
 - `miss_distance_km` — closest approach distance in km
 - `estimated_diameter_km` — average of min/max estimated diameter
 
