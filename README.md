@@ -28,11 +28,11 @@ Built as part of a structured ML fundamentals study path. The project covers the
 
 ## Project Structure
 
--_1fetch.py          # NASA API data collection
--_2eda.py            # Exploratory data analysis and preprocessing
--_3baseline.py       # Random Forest baseline model
--_4neuralnetwork.py  # Keras neural network classifier
--neo_data.csv        # Collected asteroid dataset
+- _1fetch.py          # NASA API data collection
+- _2eda.py            # Exploratory data analysis and preprocessing
+- _3baseline.py       # Random Forest baseline model
+- _4neuralnetwork.py  # Keras neural network classifier
+- neo_data.csv        # Collected asteroid dataset
 
 ## Setup
 
